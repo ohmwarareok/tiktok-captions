@@ -478312,5 +478312,982 @@
       "audio": "female_thai",
       "duration": "แปดวินาที"
     }
+  ],
+  "1736645710943454961": [
+    {
+      "visual_prompt": "9:16 photorealistic, clear plastic seasoning jars with measurement scale, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายทำกับข้าว แม่ครัวทั้งหลาย มัวทำอะไรอยู่ ในคลิปถูกกว่าข้างนอกเยอะมาก ขวดโหลสำหรับเก็บอาหาร เนื้อใสแจ๋ว มีสเกลบอกปริมาณชัดเจน ปากกว้างเทของเหลวหรือผงสะดวกสุดๆ รีบกดตะกร้าเลยทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, hands holding a plastic seasoning bottle in kitchen, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เบื่อไหมกับครัวรกๆ ที่หาของไม่เจอ ในคลิปนี้ราคาดีกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร มีสเกลวัดตวงเป๊ะทุกมื้อ ปากกว้างตักง่ายใส่สบาย ไม่หกเลอะเทอะ ของมันต้องมีรีบกดตะกร้าด่วนๆ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, a batch of seasoning bottles on a kitchen shelf, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ล๊อตนี้มาแค่นี้ เพิ่งเข้ามาเมื่อเช้า คนถามหากันเยอะมาก บอกเลยว่าในคลิปถูกกว่าข้างนอกเพียบ ขวดโหลสำหรับเก็บอาหาร ทนความร้อนเย็นได้ดี มีสเกลบอกปริมาณแม่นยำ ปากกว้างใช้งานง่าย กดตะกร้าก่อนหมดนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, a person pouring sugar into a wide-mouth container, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ซื้อมาใช้เองแล้วต้องมาบอกต่อ เจอของดีเลยเอามาฝาก ในคลิปนี้ถูกกว่าไปซื้อเองข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร เนื้อใสเห็นชัด มีสเกลตวงในตัว ปากกว้างใส่น้ำตาลหรือแป้งไม่หก กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, kitchen counter organized with clear condiment jars, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายทำกับข้าว คนรักความสะอาดในครัวต้องดู ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร มีสเกลบอกปริมาณเป๊ะ ใส่ของเหลวหรือผงได้หมด ปากกว้างล้างทำความสะอาดง่ายมาก อย่ารอช้ารีบกดตะกร้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, close-up of measurement lines on a plastic food jar, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ปัญหากลัวตวงพลาดทำอาหารไม่อร่อยจะหมดไป ในคลิปถูกกว่าข้างนอกเยอะมาก ขวดโหลสำหรับเก็บอาหาร มีสเกลบอกปริมาณชัดเจน ปากกว้างใช้งานสะดวกสุดๆ ใส่ผงใส่ของเหลวได้หมด รีบกดตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, neatly stacked clear storage jars in pantry, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้มาแค่นี้ เพิ่งลงของเมื่อเช้าคนแย่งกันสนั่น ในคลิปถูกกว่าข้างนอกกระจาย ขวดโหลสำหรับเก็บอาหาร ใส่อาหารแห้งหรือผงปรุงรสได้ ปากกว้างมีสเกลตวงในตัว สะดวกจริงไม่จกตา กดตะกร้าเร็ว",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, user showing wide mouth of seasoning jar, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกเพื่อนว่าของมันดีจริงเลยต้องป้ายยา ในคลิปถูกกว่าข้างนอกแบบจุกๆ ขวดโหลสำหรับเก็บอาหาร ปากกว้างพิเศษตักง่าย มีสเกลบอกปริมาณเป๊ะเว่อร์ ใส่เครื่องปรุงอะไรก็เวิร์ค กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, modern kitchen setup with condiment containers, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แม่ครัวมือโปรทั้งหลายทำไมยังไม่มีอันนี้ ในคลิปถูกกว่าข้างนอกเยอะมาก ขวดโหลสำหรับเก็บอาหาร มีสเกลวัดปริมาณแม่นยำ ปากกว้างใส่ของเหลวและผงได้ง่ายสุดๆ ของมันต้องมี รีบกดตะกร้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, liquid being poured into a transparent jar with scale, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ปัญหากรอกของใส่ขวดแล้วหกเลอะเทอะจะหมดไป ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร ปากกว้างสะใจ มีสเกลบอกปริมาณชัดเจน ใส่ได้ทั้งของเหลวและผง ไม่ต้องคิดเยอะกดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, fresh batch of transparent seasoning bottles, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้มาแค่นี้ของกำลังจะหมดเกลี้ยงแล้วแม่ ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร เนื้อใสปิ๊ง มีสเกลบอกปริมาณ ปากกว้างตักของง่ายใช้งานสะดวกสุดๆ รีบกดตะกร้าก่อนของหมดนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, happy cook holding seasoning bottle in kitchen, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกเพื่อนว่าอันนี้ใช้ดีจริงไม่จกตา ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร มีสเกลบอกปริมาณเป๊ะ ปากกว้างใส่ของเหลวหรือผงสบายมาก สะอาดเรียบร้อย กดตะกร้าด่วนๆ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, clear containers filled with white powder and spices, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายทำกับข้าว แม่ครัวหัวป่าก์ห้ามพลาดเลยนะ ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร มีสเกลบอกปริมาณชัดเจน ปากกว้างเติมของง่าย ใส่ได้ทั้งผงและของเหลว กดตะกร้าโลด",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, wiping clean a transparent seasoning jar, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ปัญหาขวดเครื่องปรุงเก่าๆ เหนียวเหนอะหนะจะหมดไป ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร ปากกว้างล้างง่าย มีสเกลบอกปริมาณเป๊ะ ใส่ของเหลวหรือผงได้ดีเยี่ยม กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, multiple seasoning bottles lined up neatly, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้เพิ่งเข้ามาเมื่อเช้าของเหลือน้อยมาก ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร มีสเกลบอกปริมาณแม่นยำ ปากกว้างใช้งานสะดวก ใส่ของเหลวและผงได้ครบ จบในขวดเดียว กดตะกร้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, person measuring powder with scale on jar, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ซื้อมาลองใช้เองแล้วติดใจเลยต้องบอกต่อ ในคลิปถูกกว่าข้างนอกเยอะมาก ขวดโหลสำหรับเก็บอาหาร มีสเกลบอกปริมาณชัด ปากกว้างใส่ของเหลวและผงได้ง่าย ไม่หกเลอะเทอะ รีบกดตะกร้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, kitchen shelf featuring clear food storage jars, no text, no logo, no children, no baby, no kids",
+      "tts_text": "คนรักบ้าน สายทำครัวตัวยงต้องจัดแล้วป่ะ ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร ดีไซน์ใสสะอาด มีสเกลบอกปริมาณ ปากกว้างใส่ของเหลวและผงสะดวกสุดๆ กดตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, opening the lid of a clear seasoning jar, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ปัญหาฝาขวดเปิดยากเทลำบากจะไม่มีอีกต่อไป ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร ปากกว้างฝาเปิดปิดง่าย มีสเกลบอกปริมาณ ใส่ของเหลวหรือผงก็เวิร์ค กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, arranged set of wide-mouth seasoning jars, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้มาน้อยมากคนแย่งกันซื้อเพียบ ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร มีสเกลตวงชัดเจน ปากกว้างใส่ของเหลวและผงได้สะใจ ครบเครื่องเรื่องในครัว กดตะกร้าเถอะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, kitchen counter top view with transparent jars, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกเพื่อนว่าของดีราคาโดนต้องรีบตำ ในคลิปถูกกว่าข้างนอกเยอะ ขวดโหลสำหรับเก็บอาหาร มีสเกลบอกปริมาณเป๊ะ ปากกว้างใส่ของเหลวและผงได้สะดวกมากครัวไม่รก กดตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    }
+  ],
+  "1729433827449932074": [
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โอ๊ย คนชอบกินขนมขบเคี้ยวทำไมเพิ่งรู้ ในคลิปนี้ถูกกว่าข้างนอกเยอะเลย เครื่องทำป๊อปคอร์น กำลังไฟแปดร้อยห้าสิบวัตต์ร้อนเร็ว ป็อปไว ความจุขนาดใหญ่ทำได้ครั้งละมากถอดล้างทำความสะอาดง่าย ปลอดภัยมีระบบตัดไฟอัตโนมัติป้องกันความร้อนเกิน ไร้น้ำมันอร่อยดีต่อสุขภาพไม่ต้องใช้น้ำมัน กดในตะกร้าด่วนๆจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย สายปาร์ตี้หนังรอบดึกยังซื้อแพงอยู่อีกเหรอ ในคลิปนี้ถูกกว่าข้างนอกเยอะนะ เครื่องทำป๊อปคอร์น วัสดุคุณภาพดีแข็งแรงปลอดภัย ใช้งานง่ายปุ่มเปิดปิดแคี่ปุ่มเดียว ป็อปคอร์นอร่อยได้ที่บ้านคุณ ทำได้ง่ายเพียงใส่เมล็ดข้าวโพดเติมเนยและเครื่องปรุงได้ตามชอบ รีบกดตะกร้าเลยทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม คนชอบดูซีรีส์แล้วไม่มีของกินเล่นในมือเนี่ยนะ ในคลิปนี้ถูกกว่าข้างนอกเยอะมาก เครื่องทำป๊อปคอร์น อร่อยง่ายได้ทุกวัน กำลังไฟแปดร้อยห้าสิบวัตต์ร้อนเร็ว ป็อปไว ทำความสะอาดง่ายถอดชิ้นส่วนได้ ปลอดภัยมีระบบตัดไฟอัตโนมัติป้องกันความร้อนเกิน กดสั่งในตะกร้ากันได้เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "อุ๊ย ใครยังซื้อป๊อปคอร์นโรงหนังแพงๆอยู่อีกเนี่ย ในคลิปนี้ถูกกว่าข้างนอกเยอะเลย เครื่องทำป๊อปคอร์น ความจุขนาดใหญ่ทำได้ครั้งละมาก วัสดุคุณภาพดีแข็งแรงปลอดภัย ไร้น้ำมันอร่อยดีต่อสุขภาพไม่ต้องใช้น้ำมัน เติมเนยและเครื่องปรุงได้ตามชอบ กดในตะกร้าโลด",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย คนรักการทำขนมกินเองทำไมเพิ่งมาเห็น ในคลิปนี้ถูกกว่าข้างนอกเยอะมาก เครื่องทำป๊อปคอร์น อร่อยง่ายได้ทุกวัน กำลังไฟแปดร้อยห้าสิบวัตต์ร้อนเร็วป็อปไว ทำความสะอาดง่ายถอดชิ้นส่วนได้ ใช้งานง่ายปุ่มเปิดปิดแคี่ปุ่มเดียว ป็อปคอร์นอร่อยได้ที่บ้านคุณ กดตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โอย คนชอบกินข้าวโพดคั่วแต่ทำไม่เป็นต้องดู ในคลิปนี้ถูกกว่าข้างนอกเยอะเลย เครื่องทำป๊อปคอร์น ทำได้ง่ายเพียงใส่เมล็ดข้าวโพด ความจุขนาดใหญ่ทำได้ครั้งละมาก ปลอดภัยมีระบบตัดไฟอัตโนมัติป้องกันความร้อนเกิน ไร้น้ำมันอร่อยดีต่อสุขภาพไม่ต้องใช้น้ำมัน รีบกดตะกร้าเลยจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม คนจัดปาร์ตี้ที่บ้านบ่อยทำไมตกยุคจัง ในคลิปนี้ถูกกว่าข้างนอกเยอะนะ เครื่องทำป๊อปคอร์น วัสดุคุณภาพดีแข็งแรงปลอดภัย กำลังไฟแปดร้อยห้าสิบวัตต์ร้อนเร็วป็อปไว ทำความสะอาดง่ายถอดชิ้นส่วนได้ ป็อปคอร์นอร่อยได้ที่บ้านคุณ กดสั่งในตะกร้ากันได้เลยทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย ใครยังซื้อขนมแพงๆกินอยู่อีกเล่า ในคลิปนี้ถูกกว่าข้างนอกเยอะเลย เครื่องทำป๊อปคอร์น ใช้งานง่ายปุ่มเปิดปิดแคี่ปุ่มเดียว เติมเนยและเครื่องปรุงได้ตามชอบ ไร้น้ำมันอร่อยดีต่อสุขภาพไม่ต้องใช้น้ำมัน ปลอดภัยมีระบบตัดไฟอัตโนมัติป้องกันความร้อนเกิน กดตะกร้าเร็ว",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "อุ๊ย คนติดซีรีส์แล้วปากว่างตลอดเวลาต้องดู ในคลิปนี้ถูกกว่าข้างนอกเยอะมาก เครื่องทำป๊อปคอร์น อร่อยง่ายได้ทุกวัน ความจุขนาดใหญ่ทำได้ครั้งละมาก ทำได้ง่ายเพียงใส่เมล็ดข้าวโพด กำลังไฟแปดร้อยห้าสิบวัตต์ร้อนเร็วป็อปไว กดดูราคาในตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โอย คนชอบกินของอร่อยทำไมพลาดเครื่องนี้ ในคลิปนี้ถูกกว่าข้างนอกเยอะเลย เครื่องทำป๊อปคอร์น วัสดุคุณภาพดีแข็งแรงปลอดภัย ทำความสะอาดง่ายถอดชิ้นส่วนได้ ไร้น้ำมันอร่อยดีต่อสุขภาพไม่ต้องใช้น้ำมัน ป็อปคอร์นอร่อยได้ที่บ้านคุณ กดตะกร้าด่วนๆจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม สายคาเฟ่สายทำขนมกินเองเพิ่งเห็นเหรอ ในคลิปนี้ถูกกว่าข้างนอกเยอะนะ เครื่องทำป๊อปคอร์น กำลังไฟแปดร้อยห้าสิบวัตต์ร้อนเร็วป็อปไว ใช้งานง่ายปุ่มเปิดปิดแคี่ปุ่มเดียว เติมเนยและเครื่องปรุงได้ตามชอบ ปลอดภัยมีระบบตัดไฟอัตโนมัติ กดสั่งในตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย ใครยังซื้อป๊อปคอร์นถุงแพงๆกินอยู่อีก ในคลิปนี้ถูกกว่าข้างนอกเยอะเลย เครื่องทำป๊อปคอร์น ความจุขนาดใหญ่ทำได้ครั้งละมาก ทำได้ง่ายเพียงใส่เมล็ดข้าวโพด ทำความสะอาดง่ายถอดชิ้นส่วนได้ ไร้น้ำมันอร่อยดีต่อสุขภาพไม่ต้องใช้น้ำมัน กดตะกร้าเร็วทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "อุ๊ย คนชอบสังสรรค์วันหยุดทำไมไม่มีติดบ้าน ในคลิปนี้ถูกกว่าข้างนอกเยอะมาก เครื่องทำป๊อปคอร์น อร่อยง่ายได้ทุกวัน วัสดุคุณภาพดีแข็งแรงปลอดภัย ปลอดภัยมีระบบตัดไฟอัตโนมัติป้องกันความร้อนเกิน ป็อปคอร์นอร่อยได้ที่บ้านคุณ กดในตะกร้าโลด",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โอย คนชอบกินของทานเล่นตอนดูหนังฟังทางนี้ ในคลิปนี้ถูกกว่าข้างนอกเยอะเลย เครื่องทำป๊อปคอร์น กำลังไฟแปดร้อยห้าสิบวัตต์ร้อนเร็วป็อปไว ใช้งานง่ายปุ่มเปิดปิดแคี่ปุ่มเดียว เติมเนยและเครื่องปรุงได้ตามชอบ กดดูราคาในตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม คนรักสุขภาพแต่อยากกินขนมต้องดู ในคลิปนี้ถูกกว่าข้างนอกเยอะนะ เครื่องทำป๊อปคอร์น ไร้น้ำมันอร่อยดีต่อสุขภาพไม่ต้องใช้น้ำมัน ทำได้ง่ายเพียงใส่เมล็ดข้าวโพด ความจุขนาดใหญ่ทำได้ครั้งละมาก ทำความสะอาดง่ายถอดชิ้นส่วนได้ กดตะกร้าเลยจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย ใครยังทำป๊อปคอร์นไหม้กระทะใช้อยู่อีก ในคลิปนี้ถูกกว่าข้างนอกเยอะเลย เครื่องทำป๊อปคอร์น กำลังไฟแปดร้อยห้าสิบวัตต์ร้อนเร็วป็อปไว ปลอดภัยมีระบบตัดไฟอัตโนมัติป้องกันความร้อนเกิน วัสดุคุณภาพดีแข็งแรงปลอดภัย ป็อปคอร์นอร่อยได้ที่บ้านคุณ กดตะกร้าเร็ว",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "อุ๊ย คนมีเด็กๆหรือชอบจัดปาร์ตี้ทำไมตกข่าว ในคลิปนี้ถูกกว่าข้างนอกเยอะมาก เครื่องทำป๊อปคอร์น ความจุขนาดใหญ่ทำได้ครั้งละมาก ใช้งานง่ายปุ่มเปิดปิดแคี่ปุ่มเดียว ทำความสะอาดง่ายถอดชิ้นส่วนได้ เติมเนยและเครื่องปรุงได้ตามชอบ กดสั่งในตะกร้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โอย คนชอบกินข้าวโพดคั่วสดใหม่ฟังทางนี้ ในคลิปนี้ถูกกว่าข้างนอกเยอะเลย เครื่องทำป๊อปคอร์น อร่อยง่ายได้ทุกวัน ไร้น้ำมันอร่อยดีต่อสุขภาพไม่ต้องใช้น้ำมัน ทำได้ง่ายเพียงใส่เมล็ดข้าวโพด ปลอดภัยมีระบบตัดไฟอัตโนมัติป้องกันความร้อนเกิน กดตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม สายกินจุบจิบตอนดึกทำไมยังไม่มีเครื่องนี้ ในคลิปนี้ถูกกว่าข้างนอกเยอะนะ เครื่องทำป๊อปคอร์น กำลังไฟแปดร้อยห้าสิบวัตต์ร้อนเร็วป็อปไว วัสดุคุณภาพดีแข็งแรงปลอดภัย ป็อปคอร์นอร่อยได้ที่บ้านคุณ ทำความสะอาดง่ายถอดชิ้นส่วนได้ กดดูราคาในตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย ใครยังซื้อป๊อปคอร์นสำเร็จรูปแพงๆกินอยู่ ในคลิปนี้ถูกกว่าข้างนอกเยอะเลย เครื่องทำป๊อปคอร์น ใช้งานง่ายปุ่มเปิดปิดแคี่ปุ่มเดียว ความจุขนาดใหญ่ทำได้ครั้งละมาก เติมเนยและเครื่องปรุงได้ตามชอบ ไร้น้ำมันอร่อยดีต่อสุขภาพ กดตะกร้าโลด",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    }
+  ],
+  "1736342225274700942": [
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, various pastry fillings in clear plastic bags neatly arranged with ingredients like black beans and custard cream displayed around, bright kitchen background, no children, no baby, no kids",
+      "tts_text": "สายทำกับข้าว แม่ครัวคนเก่งตื่นได้แล้ว ในคลิปนี้ถูกกว่าเยอะเลย ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล สะดวกรวดเร็ว ทำขนมได้หลากหลายสุดๆ รีบกดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, close up of sweet purple yam and taro fillings in transparent packages with fresh taro and yam roots on wooden table, no children, no baby, no kids",
+      "tts_text": "ปัญหากลัวทำขนมไม่อร่อยใช่ไหม ของชิ้นนี้ช่วยได้ ในคลิปราคาถูกกว่าข้างนอกมาก ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล อร่อยกว่าแถมสะดวกมาก กดตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, colorful pastry fillings in vacuum sealed bags with red beans and black sesame seeds in bowls, festive holiday theme, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้มาแค่นี้เองบอกเลย ของกำลังจะหมดไวมาก ในคลิปถูกกว่าข้างนอกเยอะนะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล วัตถุดิบคุณภาพดีมาก กดซื้อในตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, bright display of pandan kaya and golden bean fillings in clear bags with fresh pandan leaves and soybeans, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกเพื่อนเลยว่าต้องลอง เจอของดีเลยเอามาฝาก ในคลิปถูกกว่าเยอะมาก ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล สะดวกรวดเร็วสุดๆ อย่ารอช้ากดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, assortment of sweet fillings including red bean and black sesame in clear pouches surrounded by festive decorations, no children, no baby, no kids",
+      "tts_text": "สายทำกับข้าว แม่ครัวทั้งหลาย มัวทำอะไรอยู่ ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล หวานน้อยอร่อยกว่าเดิม รีบกดตะกร้ากันเถอะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, flat lay of various fruit and bean dessert pastes in plastic bags with fresh ingredients placed around them, no children, no baby, no kids",
+      "tts_text": "เบื่อไหมกับการกวนไส้ขนมเองแบบเดิมๆ ปัญหานี้แก้ได้ด้วยสิ่งนี้ ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล ทำขนมได้หลากหลาย กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, stock is running low concept with neatly stacked bags of sweet pastry fillings and Christmas decorations, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้มาแค่นี้จริงๆ เพิ่งเข้ามาเมื่อเช้าคนถามเพียบ ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล สะดวกรวดเร็วมาก กดตะกร้าด่วนจี๋",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, happy sharing concept with multiple transparent bags of yam, taro, and custard fillings on a clean kitchen counter, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกเพื่อนว่าของมันต้องมี เจอของดีเลยเอามาบอกต่อ ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล อร่อยกว่าแน่นอน กดตะกร้าให้ไว",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, professional kitchen setting with colorful dessert fillings in clear pouches and bowls of natural ingredients, no children, no baby, no kids",
+      "tts_text": "สายทำกับข้าว แม่ครัวมือโปรทั้งหลาย ฟังทางนี้ก่อน ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล วัตถุดิบคุณภาพดีมาก กดตะกร้าสิคะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, close up of smooth textured fillings in clear packaging with raw ingredients displayed decoratively, no children, no baby, no kids",
+      "tts_text": "ปวดหัวกับเรื่องทำขนมใช่ไหม ให้สิ่งนี้ช่วยแก้ปัญหา ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล สะดวก รวดเร็ว อร่อยกว่า กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, limited stock arrangement of various sweet fillings in transparent bags with holiday themed background, no children, no baby, no kids",
+      "tts_text": "ของมาน้อยมากบอกเลย กำลังจะหมดเกลี้ยงแล้วนะ ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล ทำขนมได้หลากหลาย รีบกดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, recommendation concept featuring bags of pandan and bean fillings with fresh leaves and seeds on a wooden board, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกเพื่อนเลยว่าอันนี้เด็ดจริง เอามาฝากแล้ว ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล หวานน้อยอร่อยกว่า กดตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, bakery ingredients showcase with colorful sweet pastes in sealed plastic bags and bowls of raw grains, no children, no baby, no kids",
+      "tts_text": "สายทำกับข้าว แม่ครัวคนเก่งมาช็อปด่วนเลยทุกคน ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล สะดวกรวดเร็วสุดยอด กดตะกร้าไวๆ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, problem solving display with various pastry fillings and festive winter decorations on the table, no children, no baby, no kids",
+      "tts_text": "เหนื่อยกับการเตรียมของทำขนมใช่ไหม ชิ้นนี้ช่วยได้ ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล วัตถุดิบคุณภาพดี กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, fresh batch arrival concept with beautifully organized dessert fillings in clear pouches and colorful bowls, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้มาแค่นี้เพิ่งเข้าเมื่อเช้า คนแย่งกันซื้อใหญ่ ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล ทำขนมได้หลากหลาย กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, friendly sharing theme with transparent bags of taro, yam, and custard fillings with fresh ingredients, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกเพื่อนว่าใช้ดีเลยต้องบอกต่อให้รู้กัน ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล สะดวก รวดเร็ว อร่อยกว่า กดตะกร้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, kitchen counter arrangement featuring multiple varieties of sweet fillings in bags alongside natural ingredients, no children, no baby, no kids",
+      "tts_text": "สายทำกับข้าว แม่ครัวหัวปั่นทั้งหลายดูทางนี้ ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล หวานน้อยอร่อยกว่าเดิม รีบกดตะกร้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, solution focused display of pastry fillings in clear plastic packaging with festive decorative accents, no children, no baby, no kids",
+      "tts_text": "เบื่อขั้นตอนยุ่งยากเวลาทำขนมใช่ไหม ตัวนี้ช่วยได้ ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล วัตถุดิบคุณภาพดี กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, limited availability display of sweet dessert fillings in vacuum bags with Christmas themed background, no children, no baby, no kids",
+      "tts_text": "ของมาน้อยมากและกำลังจะหมดไวสุดๆแล้วนะ ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล สะดวกรวดเร็วมาก กดตะกร้าด่วนจี๋",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, no text, no logo, recommendation display with various sweet pastes in clear bags and bowls of fresh beans and seeds, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกเพื่อนว่าเจอของดีเลยเอามาฝากทุกคน ในคลิปถูกกว่าข้างนอกเยอะ ไส้ขนมสำเร็จรูป ตราสยามบานาน่า หวานกำลังดี มีแปดไส้ครึ่งกิโลถึงหนึ่งกิโล ทำขนมได้หลากหลาย กดตะกร้าสิคะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    }
+  ],
+  "1737265649540040158": [
+    {
+      "visual_prompt": "9:16 photorealistic close up of egg pastry box and salted egg yolk pastry on plate, natural lighting, elegant background, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายกินของอร่อยทั้งหลาย ใครพลาดคู่นี้บอกเลยว่าเสียดายแย่ ในคลิปนี้ถูกกว่าเยอะเลย ไข่ทะลักและไข่บึ้ม ไส้แน่นๆ ไข่แดงเค็มเน้นๆ แป้งบางนุ่มละมุนลิ้น อร่อยฟินเต็มคำแบบนี้ รีบกดตะกร้าด่วนๆ เลยนะทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic top down view of chinese pastry with double egg yolks, flowers around, soft lighting, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โอ๊ยเพิ่งไปซื้อแพงๆ กันมาได้ไง ในคลิปถูกกว่าข้างนอกตั้งเยอะ ไข่ทะลักไข่บึ้มกล่องคู่สุดฟิน ไส้ทะลักทะลาย ไข่แดงลูกใหญ่สะใจ กัดตรงไหนก็เจอแต่ไข่แดงมันๆ หอมอร่อยกลมกล่อม รีบจิ้มตะกร้าสั่งกันด่วนๆ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic appetizing shot of cut pastry showing salted egg yolks, vibrant colors, premium look, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้เพิ่งเข้ามาเมื่อเช้าคนถามหาเพิ่งของหมดเกลี้ยง ในคลิปนี้บอกเลยว่าถูกกว่าเยอะมาก ไข่ทะลักรวมกับไข่บึ้ม ไส้ทะลักไข่เค็มตูมๆ แป้งบางกรอบนอกนุ่มใน หอมอร่อยจนหยุดไม่ได้ กดตะกร้าสั่งก่อนของจะหมดนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic delicious pastry boxes stacked nicely on rustic wooden table with green leaves, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกต่อกันมาว่าเด็ดจริงต้องลอง ในคลิปนี้ราคาถูกกว่าข้างนอกเยอะมาก ไข่ทะลักคู่ไข่บึ้มสุดอร่อย ไส้แน่นทะลักสะใจ ไข่เค็มเยิ้มๆ หวานมันกำลังดี กินกับชาหรือกาแฟก็เข้ากันสุดๆ กดสั่งในตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic delicious pastry served on a ceramic plate with flowers, bright studio lighting, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายคาเฟ่สายขนมหวานตัวยง ทำไมยังไม่ยอมกด ในคลิปราคาถูกกว่าร้านอื่นเยอะ ไข่ทะลักพร้อมไข่บึ้มเซตคู่สุดคุ้ม ไส้เน้นๆ ไข่แดงลูกโตเต็มคำ หอมอร่อยละมุนลิ้นสุดๆ แบบนี้ต้องรีบกดตะกร้าแล้วล่ะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic packaging of traditional pastry with golden crust and salted egg yolk, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เคยไหมหิวขนมอร่อยๆ แต่หาทานยากบอกเลยว่าช่วยได้ ในคลิปนี้ถูกกว่าข้างนอกเยอะ ไข่ทะลักแถมไข่บึ้มจัดเต็ม ไส้ทะลักทะล้นไข่เค็มเต็มคำ หอมหวานมันเค็มลงตัวพอดีเป๊ะ กดตะกร้าสั่งด่วนๆ เลยจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic sweet pastry split in half revealing rich filling and egg yolk, soft background, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ของเข้ามาน้อยมากกำลังจะหมดเกลี้ยงแล้วนะทุกคน ในคลิปถูกกว่าข้างนอกเยอะมาก ไข่ทะลักและไข่บึ้มในตำนาน ไส้เนียนนุ่มไข่แดงโตๆ กัดคำไหนก็ฟินคำนั้น อร่อยจนต้องร้องขอชีวิต รีบกดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic luxury presentation of egg yolk pastries on green background with white flowers, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนฝากบอกมาว่าเจอของอร่อยเลยเอามาฝาก ในคลิปถูกกว่าข้างนอกเยอะเลย ไข่ทะลักคู่ไข่บึ้มกล่องสวยหรู ไส้แน่นไข่เค็มเยิ้มๆ แป้งบางนุ่มละมุนลิ้น ไม่หวานเลี่ยนจนเกินไป กดดูในตะกร้าด่วนๆ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic delicious mooncake style pastry with salted egg yolk on rustic plate, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายชอบกินของอร่อยรสชาติเข้มข้นมาทางนี้เลย ในคลิปถูกกว่าข้างนอกเยอะ ไข่ทะลักกับไข่บึ้มจัดเซตคู่ ไส้แน่นทะลักไข่แดงลูกเบ้อเริ่ม หอมมันกลมกล่อมอร่อยลงตัวสุดๆ ช้าหมดอดกินนะกดตะกร้าเร็ว",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic close up of golden pastry crust with yellow filling and salted egg, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เบื่อไหมกับขนมไส้น้อยมีแต่แป้งขนมตัวนี้ช่วยได้ ในคลิปถูกกว่าข้างนอกเยอะ ไข่ทะลักและไข่บึ้มไส้ทะลักสมชื่อ ไข่แดงเค็มมันสะใจ แป้งบางอร่อยกรุบกริบ รีบกดใส่ตะกร้าก่อนของจะหมดเกลี้ยง",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic product shot of pastry boxes with festive packaging and floral decor, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้มาแค่นี้คนแย่งกันซื้อเพียบเมื่อเช้า ในคลิปบอกเลยว่าถูกกว่าเยอะ ไข่ทะลักคู่ไข่บึ้มกล่องใหญ่ ไส้ทะลักทะลายไข่แดงเต็มคำ หอมอร่อยหวานมันกำลังดี รีบกดตะกร้าก่อนจะอดกินนะทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic two pastry boxes displayed elegantly with fresh white flowers, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกว่าอันนี้อร่อยจริงจังเลยต้องรีบป้ายยา ในคลิปถูกกว่าข้างนอกเยอะ ไข่ทะลักพร้อมไข่บึ้มสุดฟิน ไส้แน่นไข่เค็มเยิ้มๆ หอมหวานมันกลมกล่อมลงตัวสุดๆ ใครไม่กดคือพลาดมากบอกเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic beautiful arrangement of golden pastry and egg yolk on white ceramic dish, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายของหวานสายเบเกอรีตัวจริงเสียงจริงต้องดู ในคลิปถูกกว่าข้างนอกเยอะมาก ไข่ทะลักและไข่บึ้มคู่หูความอร่อย ไส้ทะลักไข่เค็มเน้นๆ หอมนุ่มละมุนลิ้นทุกคำที่เคี้ยว กดตะกร้ากันได้เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic top view of traditional Chinese pastry sliced open showing rich fillings, no text, no logo, no children, no baby, no kids",
+      "tts_text": "หิวดึกๆ แต่ไม่อยากกินเยอะของชิ้นนี้ช่วยได้จริงๆ ในคลิปถูกกว่าข้างนอกเยอะ ไข่ทะลักคู่ไข่บึ้มไส้แน่นๆ ไข่แดงลูกใหญ่สะใจ หอมมันกลมกล่อมอร่อยฟินเวอร์ กดสั่งในตะกร้าด่วนๆ เลยจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic appetizing pastry box with traditional Chinese patterns on green surface, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ของมาน้อยมากๆ ล็อตนี้กำลังจะหมดเกลี้ยงแล้วนะ ในคลิปถูกกว่าข้างนอกเยอะ ไข่ทะลักและไข่บึ้มกล่องคู่ ไส้ทะลักไข่เค็มเต็มเม็ดเต็มหน่วย หอมหวานมันกำลังดี รีบกดตะกร้าด่วนก่อนหมด",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic close up of golden crust pastry with salted egg yolk filling, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกว่าซื้อไปฝากใครก็ติดใจเลยเอามาบอกต่อ ในคลิปถูกกว่าข้างนอกเยอะ ไข่ทะลักพร้อมไข่บึ้มสุดยอดของอร่อย ไส้แน่นไข่เค็มเยิ้มๆ แป้งบางอร่อยนุ่มลิ้น รีบกดตะกร้ากันเลยทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic elegant shot of egg pastry with green leaves and soft morning light, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายกินจุสายชอบของอร่อยรสชาติดีห้ามพลาด ในคลิปถูกกว่าข้างนอกเยอะมาก ไข่ทะลักและไข่บึ้มเซตคู่สุดคุ้ม ไส้ทะลักไข่เค็มตูมๆ หอมหวานมันกลมกล่อมอร่อยลงตัว กดสั่งในตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic beautiful food styling of pastry boxes with yellow flowers on side, no text, no logo, no children, no baby, no kids",
+      "tts_text": "อยากกินขนมอร่อยๆ แต่ขี้เกียจออกไปซื้ออันนี้ช่วยได้ ในคลิปถูกกว่าข้างนอกเยอะ ไข่ทะลักคู่ไข่บึ้มไส้เน้นๆ ไข่แดงลูกโตสะใจ หอมมันอร่อยฟินทุกคำ รีบกดตะกร้าสั่งด่วนๆ เลยจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic delicious pastry cut in quarters showing rich yellow filling and salted egg yolk, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ของเข้ามาใหม่เมื่อเช้าคนถามหาจนเกลี้ยงแล้ว ในคลิปถูกกว่าข้างนอกเยอะ ไข่ทะลักและไข่บึ้มสุดอร่อย ไส้ทะลักไข่เค็มเน้นๆ หอมนุ่มละมุนลิ้นไม่หวานเลี่ยน รีบกดตะกร้าก่อนหมดอดกินนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic luxury pastry box with golden details and fresh white flowers around, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกว่าชิ้นนี้อร่อยแสงออกปากเลยต้องบอกต่อ ในคลิปถูกกว่าข้างนอกเยอะ ไข่ทะลักคู่ไข่บึ้มจัดเต็ม ไส้แน่นไข่แดงเยิ้มๆ หอมมันกลมกล่อมอร่อยฟินสุดๆ รีบกดตะกร้าเลยนะทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    }
+  ],
+  "1738005126601082056": [
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, steaming delicious chinese buns in a bamboo steamer, soft white dough, warm lighting, no children, no baby, no kids",
+      "tts_text": "โอ๊ยสายทำกับข้าวคนไหนยังไม่เคยลองเด่นซาลาเปาบอกเลยว่าพลาดมาก ในคลิปถูกกว่าข้างนอกเยอะ แป้งนุ่มฟูละมุนลิ้น ไส้แน่นเต็มคำ อร่อยหอมกรุ่นทุกชิ้น รีบกดตะกร้าด่วนเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, close up of fluffy steamed buns split open showing rich filling, warm atmosphere, no children, no baby, no kids",
+      "tts_text": "เฮ้ยคนรักของอร่อยท้องร้องรึยังกับเด่นซาลาเปา ในคลิปราคาถูกกว่าร้านอื่นเยอะมาก แป้งนุ่มฟู ไส้แน่นทะลุทะลวง อร่อยเต็มคำฟินสุดๆ ของดีแบบนี้ต้องรีบกดตะกร้าแล้วนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, two transparent bags of packaged steamed buns, high quality food photography, no children, no baby, no kids",
+      "tts_text": "หิวตอนดึกแต่ขี้เกียจทำอาหารใช่ไหมจัดเลยเด่นซาลาเปา ในคลิปนี้ถูกกว่าไปซื้อหน้าปากซอยเยอะ แป้งนุ่มละมุน ไส้แน่นจัดเต็ม อุ่นร้อนกินฟินมาก รีบกดสั่งในตะกร้าเลยทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, freshly steamed buns arranged nicely on a wooden plate, appetizing look, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้เพิ่งเข้ามาสดๆ ร้อนๆ คนถามหาเด่นซาลาเปากันเพียบ ในคลิปนี้ถูกกว่าที่อื่นแน่นอน แป้งนุ่มฟู ไส้แน่นทะลัก อร่อยเต็มคำสะใจสุดๆ ของกำลังจะหมดรีบกดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, hand holding a warm fluffy steamed bun, steam rising, delicious food, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกต่อว่าอร่อยจริงเลยต้องเอามาป้ายยาเด่นซาลาเปา ในคลิปถูกกว่าข้างนอกเยอะมาก แป้งนุ่มละมุนลิ้น ไส้แน่นทะลัก อร่อยเต็มคำทุกคำที่กัด รีบกดในตะกร้าด่วนจี๋เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, several steamed buns in a bamboo steamer with vapor rising, no children, no baby, no kids",
+      "tts_text": "สายกินจุบจิบต้องมีติดตู้เย็นนะเด่นซาลาเปา ในคลิปถูกกว่าไปซื้อซุปเปอร์เยอะ แป้งนุ่มฟูละมุนลิ้น ไส้แน่นทะลักเต็มคำ อุ่นกินตอนเช้าโคตรฟิน กดสั่งซื้อในตะกร้าได้เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, top view of assorted steamed buns on a rustic table, appetizing, no children, no baby, no kids",
+      "tts_text": "ตื่นสายแล้วไม่มีอะไรกินใช่ไหมหยิบเด่นซาลาเปาสิ ในคลิปนี้ถูกกว่าเจ้าอื่นเยอะมาก แป้งนุ่มนิ่ม ไส้แน่นจุใจ อร่อยเต็มคำอิ่มท้องนาน ของดีบอกต่อรีบกดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, close up of yellow and white steamed buns, soft texture, no children, no baby, no kids",
+      "tts_text": "ล็อตใหม่เพิ่งลงเมื่อเช้าเด่นซาลาเปากำลังจะหมดเกลี้ยง ในคลิปถูกกว่าข้างนอกเยอะสุดๆ แป้งนุ่มฟูละมุน ไส้แน่นทะลัก อร่อยเต็มคำไม่จกตา รีบกดสินค้าในตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, soft focus of steamed buns being picked up with chopsticks, no children, no baby, no kids",
+      "tts_text": "เพื่อนซี้บอกมาว่าต้องลองเด่นซาลาเปาตัวนี้ ในคลิปถูกกว่าไปเดินตลาดเองเยอะ แป้งนุ่มละมุน ไส้แน่นทะลักสะใจ อร่อยเต็มคำแบบตะโกน รีบกดตะกร้าก่อนของจะหมดนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, appetizing steaming buns served in traditional steamer, no children, no baby, no kids",
+      "tts_text": "สายหาของกินเล่นตอนเย็นห้ามพลาดเด่นซาลาเปา ในคลิปนี้ราคาถูกกว่าข้างนอกเยอะมาก แป้งนุ่มฟูละมุนลิ้น ไส้แน่นทะลัก อร่อยเต็มคำโคตรฟิน รีบกดตะกร้ากันได้เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, stack of delicious white and yellow steamed buns, professional food styling, no children, no baby, no kids",
+      "tts_text": "กองทัพของอร่อยบุกบ้านแล้วกับเด่นซาลาเปา ในคลิปถูกกว่าไปซื้อห้างเยอะ แป้งนุ่มนิ่มละมุน ไส้แน่นทะลักทะลาย อร่อยเต็มคำจุใจสุดๆ รีบกดตะกร้าก่อนหมดโปรนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, freshly made steamed buns cut in half showing filling, steaming hot, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้ของเข้ามาน้อยมากเด่นซาลาเปายอดฮิต ในคลิปถูกกว่าข้างนอกเยอะจริงนะ แป้งนุ่มฟูละมุน ไส้แน่นทะลักเต็มคำ อร่อยฟินทุกคำที่กิน รีบกดในตะกร้าด่วนเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, close up of delicious chinese steamed buns in a bamboo basket, no children, no baby, no kids",
+      "tts_text": "เพื่อนแนะนำมาว่าต้องลองเด่นซาลาเปาอันนี้ ในคลิปถูกกว่าร้านทั่วไปเยอะ แป้งนุ่มฟูละมุน ไส้แน่นทะลักสะใจ อร่อยเต็มคำจนต้องขอเบิ้ล รีบกดสั่งในตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, soft warm lighting on fluffy steamed buns ready to eat, no children, no baby, no kids",
+      "tts_text": "หิวด่วนแต่ไม่อยากกินอะไรหนักจัดเด่นซาลาเปาสิ ในคลิปนี้ถูกกว่าไปซื้อเองเยอะ แป้งนุ่มฟูละมุน ไส้แน่นทะลัก อร่อยเต็มคำอิ่มท้องกำลังดี รีบกดตะกร้าด่วนจี๋",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, appetizing presentation of steamed buns with nice steam, no children, no baby, no kids",
+      "tts_text": "ของอร่อยระดับตำนานเด่นซาลาเปามาแล้วจ้า ในคลิปถูกกว่าข้างนอกเยอะมาก แป้งนุ่มละมุนลิ้น ไส้แน่นทะลักสะใจ อร่อยเต็มคำฟินเวอร์ รีบกดสินค้าในตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, neatly arranged steamed buns in packaging and bamboo basket, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้มาน้อยคนแย่งกันซื้อเด่นซาลาเปา ในคลิปถูกกว่าที่อื่นเยอะจริงนะ แป้งนุ่มฟูละมุนลิ้น ไส้แน่นทะลัก อร่อยเต็มคำสะใจสุดๆ ของจะหมดแล้วรีบกดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, delicious hot steamed buns with soft fluffy texture, no children, no baby, no kids",
+      "tts_text": "เพื่อนซี้บอกว่าเด่นซาลาเปานี่เด็ดจริงต้องลอง ในคลิปถูกกว่าข้างนอกเยอะมาก แป้งนุ่มละมุนลิ้น ไส้แน่นทะลักทะลาย อร่อยเต็มคำฟินสุดๆ รีบกดสั่งในตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, warm and cozy shot of steamed buns in a bamboo steamer, no children, no baby, no kids",
+      "tts_text": "มื้อเช้าเร่งรีบต้องมีติดบ้านนะเด่นซาลาเปา ในคลิปนี้ถูกกว่าร้านค้าทั่วไปเยอะ แป้งนุ่มฟูละมุน ไส้แน่นทะลัก อร่อยเต็มคำสะใจยามเช้า รีบกดตะกร้าด่วนเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, close up shot of soft white and yellow steamed buns, no children, no baby, no kids",
+      "tts_text": "ของอร่อยฟินๆ ส่งตรงถึงบ้านกับเด่นซาลาเปา ในคลิปถูกกว่าข้างนอกเยอะสุดๆ แป้งนุ่มฟูละมุนลิ้น ไส้แน่นทะลักเต็มคำ อร่อยฟินเวอร์ รีบกดตะกร้าก่อนหมดโปร",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic no text no logo, steaming hot delicious chinese buns ready to serve, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกต่อว่าเด่นซาลาเปานี่ต้องจัดด่วน ในคลิปถูกกว่าข้างนอกเยอะมาก แป้งนุ่มละมุน ไส้แน่นทะลักสะใจ อร่อยเต็มคำทุกคำที่เคี้ยว รีบกดตะกร้าเลยทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    }
+  ],
+  "1729592709585733951": [
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, yellow cheese dip packages, no children, no baby, no kids, no text, no logo",
+      "tts_text": "โอ๊ย คนชอบกินของทอดมารวมกันตรงนี้เลย ในคลิปนี้ถูกกว่าข้างนอกเยอะมาก บอกเลยชีสดิปตราชีสโตะเล็กจัดโปรหนึ่งแถมหนึ่งแน่นๆ เนื้อเนียนเข้มข้น หอมมัน จิ้มกับเฟรนช์ฟรายหรือไก่ทอดก็อร่อยฟินจนหยุดไม่ได้ รีบกดสั่งในตะกร้าด่วนก่อนของจะหมดเกลี้ยงนะทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, cheese sauce in small packets, no children, no baby, no kids, no text, no logo",
+      "visual_prompt_extra": "no children, no baby, no kids",
+      "tts_text": "เฮ้ย ใครยังไม่มีชีสดิปติดบ้านถือว่าพลาดมาก ในคลิปบอกเลยว่าถูกกว่าไปซื้อเองข้างนอกแน่นอน ชีสดิปตราชีสโตะเล็กขนาดสี่ร้อยกรัมแถมฟรีอีกหนึ่งถุงทันที รสชาติเข้มข้นกลมกล่อม จิ้มเพลินทุกเมนูของทอด กดใส่ตะกร้ารัวๆ เลยจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, yellow cheesy dip packets on display, no children, no baby, no kids, no text, no logo",
+      "tts_text": "อุ๊ย ตายแล้ว มัวแต่ไปซื้อแพงอยู่ทำไม ในคลิปนี้ราคาถูกกว่าที่อื่นแบบเห็นๆ เลยนะ ชีสดิปตราชีสโตะเล็กสุดยอดของความอร่อย ซื้อหนึ่งได้ถึงสองคุ้มเกินเบอร์ เนื้อชีสเยิ้มๆ หอมมัน จิ้มอะไรก็อร่อยเหาะ รีบกดตะกร้าแล้วพุ่งตัวไปจ่ายเงินเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, bright yellow cheese sauce packaging, no children, no baby, no kids, no text, no logo",
+      "tts_text": "แหม ทำเป็นเดินหนี ระวังจะหมดอดกินนะจ๊ะทุกคน ในคลิปจัดให้ถูกกว่าข้างนอกเย้อะเยอะ ชีสดิปตราชีสโตะเล็กโปรเด็ดหนึ่งแถมหนึ่งมาแล้ว เนื้อเนียนละมุนลิ้น จิ้มเฟรนช์ฟราย ไส้กรอก นักเก็ต เข้ากันสุดๆ กดตะกร้าด่วนจี๋เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, delicious cheese dip for snacks, no children, no baby, no kids, no text, no logo",
+      "tts_text": "ฮั่นแน่ รู้นะว่าน้ำลายสอแล้วสิ ในคลิปราคาถูกกว่าข้างนอกจนต้องตกใจ ชีสดิปตราชีสโตะเล็กแพ็คคู่สุดคุ้มหนึ่งแถมหนึ่ง รสชาติเข้มข้นสะใจ จิ้มกับอะไรก็อร่อยแสงออกปาก รีบกดใส่ตะกร้าก่อนสินค้าหมดสต็อกนะจ๊ะแม่จ๋า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, cheese dip packets and french fries illustration, no children, no baby, no kids, no text, no logo",
+      "tts_text": "ว้าย ตายแล้ว ยังไม่กดอีกเหรอเนี่ย ในคลิปถูกกว่าข้างนอกเยอะมากกกก ชีสดิปตราชีสโตะเล็กจัดโปรแรงหนึ่งแถมหนึ่งจุใจ เนื้อชีสเข้มข้น หอมมันกลมกล่อม จิ้มไก่ทอด เฟรนช์ฟรายด์ ฟินสุดๆ กดตะกร้าแล้วรอลุ้นรับความอร่อยที่บ้านได้เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, yellow cheese dip product presentation, no children, no baby, no kids, no text, no logo",
+      "tts_text": "เอ้า เร่เข้ามาจ้า ใครชอบกินของทอดฟังทางนี้ ในคลิปนี้บอกเลยว่าถูกกว่าไปซื้อหน้าปากซอยเยอะ ชีสดิปตราชีสโตะเล็กแถมฟรีอีกหนึ่งถุงแบบจุกๆ เนื้อแน่น หอมชีสเน้นๆ จิ้มกับอะไรก็อร่อยติดใจ กดตะกร้าด่วนๆ เลยนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, cheesy dip packets close up, no children, no baby, no kids, no text, no logo",
+      "tts_text": "โอ๊ย มัวรออะไรอยู่เล่า ในคลิปนี้จัดราคาถูกกว่าข้างนอกแบบจุกใจสุดๆ ชีสดิปตราชีสโตะเล็กโปรหนึ่งแถมหนึ่งจัดเต็ม เนื้อชีสเนียนนุ่ม หอมมันกลมกล่อม จิ้มกับของทอดได้ทุกชนิดแบบฟินๆ กดตะกร้ากันตอนนี้เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, yellow packaging of cheesy dip, no children, no baby, no kids, no text, no logo",
+      "tts_text": "เฮ้ย อย่าบอกนะว่ายังไม่เคยลอง ในคลิปนี้ราคาถูกกว่าข้างนอกเย้อะมาก ชีสดิปตราชีสโตะเล็กซื้อหนึ่งแถมหนึ่งคุ้มยิ่งกว่าคุ้ม เนื้อชีสเข้มข้น จิ้มเฟรนช์ฟราย ไส้กรอก ชีสเยิ้มสะใจแน่นอน กดสั่งจากตะกร้าได้เลยจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, tasty cheese dip for french fries, no children, no baby, no kids, no text, no logo",
+      "tts_text": "แหม ทำเป็นใจแข็ง เดี๋ยวก็หมดอดกินนะตัวเธอ ในคลิปถูกกว่าข้างนอกเยอะมากจริงๆ ชีสดิปตราชีสโตะเล็กจัดโปรหนึ่งแถมหนึ่งต้อนรับคนรักของทอด เนื้อชีสหอมมันเข้มข้น จิ้มเพลินเกินห้ามใจ กดตะกร้าด่วนเดี๋ยวนี้เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, cheese dip 400g packages, no children, no baby, no kids, no text, no logo",
+      "tts_text": "อุ๊ย ตายแล้ว ช้าหมดอดแน่ๆ คนดูจ๋า ในคลิปนี้ถูกกว่าข้างนอกจนต้องกราบ ชีสดิปตราชีสโตะเล็กโปรหนึ่งแถมหนึ่งสุดปัง เนื้อเนียนเข้มข้น หอมกลิ่นชีสเต็มคำ จิ้มกับของโปรดได้ทุกเมนู กดตะกร้าสั่งโลด",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, yellow cheese dip brand product, no children, no baby, no kids, no text, no logo",
+      "tts_text": "ฮั่นแน่ แอบมองอยู่นั่นแหละ กดเถอะเชื่อแม่ ในคลิปถูกกว่าข้างนอกเยอะมากกก ชีสดิปตราชีสโตะเล็กจัดโปรหนึ่งแถมหนึ่งให้แบบจุกๆ เนื้อชีสเข้มข้น หอมมัน จิ้มเฟรนช์ฟรายด์ ไส้กรอกทอด อร่อยฟินเวอร์ กดตะกร้ากันเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, yellow cheese dip product flatlay, no children, no baby, no kids, no text, no logo",
+      "tts_text": "ว้าย มาช้าหมดอดนะจ๊ะทุกคน ในคลิปนี้ถูกกว่าไปเดินหาซื้อข้างนอกเยอะ ชีสดิปตราชีสโตะเล็กซื้อหนึ่งแถมหนึ่งคุ้มจริงไม่จกตา เนื้อชีสหอมมันเข้มข้น จิ้มกับอะไรก็อร่อยฟินจนวางไม่ลง กดตะกร้าด่วนๆ ก่อนหมดโปร",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, cheese dip packets yellow background, no children, no baby, no kids, no text, no logo",
+      "tts_text": "เอ้า เร็วๆ เลยจ้า ช้าคืออดนะบอกให้ ในคลิปนี้ราคาถูกกว่าข้างนอกเยอะมากกกก ชีสดิปตราชีสโตะเล็กโปรแรงหนึ่งแถมหนึ่ง เนื้อชีสเนียนนุ่ม หอมมัน จิ้มกับของทอดอร่อยเข้ากันสุดๆ รีบกดใส่ตะกร้าแล้วจัดเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, cheese dip for snack lovers, no children, no baby, no kids, no text, no logo",
+      "tts_text": "โอ๊ย ทำไมดื้อแบบนี้เนี่ย ต้องให้บอกซ้ำ ในคลิปนี้ถูกกว่าข้างนอกเยอะเวอร์ ชีสดิปตราชีสโตะเล็กจัดให้จุกๆ หนึ่งแถมหนึ่ง เนื้อชีสเข้มข้น หอมมันกลมกล่อม จิ้มเฟรนช์ฟราย ไส้กรอก ฟินลืมอ้วน กดตะกร้าสั่งเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, cheese dip packages with bright lighting, no children, no baby, no kids, no text, no logo",
+      "tts_text": "เฮ้ย ใครชอบกินชีสต้องดูคลิปนี้ด่วนๆ ในคลิปถูกกว่าข้างนอกเย้อะมาก ชีสดิปตราชีสโตะเล็กโปรโมชั่นหนึ่งแถมหนึ่งสุดคุ้ม เนื้อชีสเนียนเข้มข้น จิ้มกับอะไรก็อร่อยแสงออกปาก กดตะกร้าสั่งซื้อกันได้เลยตอนนี้",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, cheesy dip brand 400g, no children, no baby, no kids, no text, no logo",
+      "tts_text": "แหม ทำเป็นลังเล ระวังของหมดไม่รู้ด้วยนะ ในคลิปนี้ถูกกว่าข้างนอกเยอะมากกกก ชีสดิปตราชีสโตะเล็กแถมฟรีอีกหนึ่งถุงทันที เนื้อชีสหอมมันเข้มข้น จิ้มเพลินเกินห้ามใจ กดตะกร้าด่วนจี๋เลยจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, yellow cheese dip product shot, no children, no baby, no kids, no text, no logo",
+      "tts_text": "อุ๊ย ตายแล้ว มัวแต่นั่งมอง เดี๋ยวหมดอดกินนะจ๊ะ ในคลิปถูกกว่าข้างนอกเยอะแบบไม่เกรงใจใคร ชีสดิปตราชีสโตะเล็กโปรหนึ่งแถมหนึ่งคุ้มสุดๆ เนื้อชีสเนียนนุ่มเข้มข้น จิ้มกับอะไรก็อร่อยฟิน รีบกดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, yellow cheese dip packets display, no children, no baby, no kids, no text, no logo",
+      "tts_text": "ฮั่นแน่ รู้นะว่ากำลังหิวอยู่ใช่ไหมล่ะ ในคลิปนี้ราคาถูกกว่าข้างนอกเยอะมาก ชีสดิปตราชีสโตะเล็กจัดเต็มโปรหนึ่งแถมหนึ่ง เนื้อชีสเข้มข้น หอมมันกลมกล่อม จิ้มเฟรนช์ฟรายด์อร่อยฟินเวอร์ กดตะกร้าสั่งด่วนๆ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, cheese dip brand packaging close up, no children, no baby, no kids, no text, no logo",
+      "tts_text": "ว้าย อย่ามัวแต่ชักช้า เดี๋ยวของหมดอดกินนะตัวเธอ ในคลิปนี้ถูกกว่าข้างนอกเยอะมากกก ชีสดิปตราชีสโตะเล็กซื้อหนึ่งแถมหนึ่งคุ้มยิ่งกว่าคุ้ม เนื้อชีสเนียนเข้มข้น จิ้มกับอะไรก็อร่อยติดใจ กดตะกร้าด่วนเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    }
+  ],
+  "1738242732932302774": [
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, a pair of coarse and fine grinding wheels, heavy duty industrial abrasive stones, workshop table grinder setting, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย สายช่างคนไหนยังใช้หินขัดกากๆ อยู่บ้าง ดูนี่สิ ในคลิปถูกกว่าข้างนอกเยอะมาก ล้อขัดม้านั่ง เนื้อหินทนทานใช้งานหนักได้สบาย ขัดโลหะคมกริบ งานไม้เรียบเนียนเป๊ะ รีบกดใส่ตะกร้าด่วนก่อนของจะหมดนะทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, industrial grinding wheels pair on a workbench, abrasive texture, workshop environment, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โอ๊ย เบื่อไหมกับงานขัดที่ช้าและกินเนื้อวัสดุ บอกเลยในคลิปนี้ถูกกว่าเยอะ ล้อขัดม้านั่ง เกรดอุตสาหกรรมใช้งานหนักได้ดีเยี่ยม ขัดเหล็กเซรามิกได้เนียนกริบ ไม่สะดุดมือ ของดีแบบนี้ต้องรีบกดตะกร้าสั่งกันเลยนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, coarse and fine grinding wheels close up, industrial workshop tools, sparks and metal working background, no text, no logo, no children, no baby, no kids",
+      "tts_text": "บอกแล้วว่าล็อตนี้มาน้อยและกำลังจะหมดไวมาก ในคลิปถูกกว่าข้างนอกเยอะสุดๆ ล้อขัดม้านั่ง สองชิ้นคู่ใจสายช่าง ขัดโลหะและไม้ได้ทนทาน งานเสร็จไวไม่ต้องออกแรงเยอะ รีบจิ้มตะกร้าสั่งซื้อกันให้ไวเลยนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, professional grinding wheels for heavy duty work, garage setting, abrasive stones, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนบอกเพื่อนเลยว่าอันนี้เด็ดจริงจนต้องบอกต่อ ในคลิปถูกกว่าข้างนอกเยอะมากๆ ล้อขัดม้านั่ง หินขัดเกรดอุตสาหกรรมงานหนัก ขัดเซรามิกและไม้โคตรเนียน ไม่มีสะดุดแน่นอน ของมันต้องมีจริงๆ รีบกดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, pair of grinding wheels for bench grinder, industrial grade abrasive stone, workshop background, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายช่างคนไหนชอบซ่อมแซมของเองห้ามพลาดเลยนะ ในคลิปถูกกว่าเยอะ ล้อขัดม้านั่ง สำหรับงานหนักเกรดอุตสาหกรรม ขัดโลหะไม้เซรามิกได้เนี้ยบสุดๆ ทนทานใช้งานได้ยาวนาน รีบกดตะกร้าซื้อด่วนก่อนจะหมดจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, industrial grinding wheel abrasive stones, coarse texture, workshop bench setup, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เจอปัญหางานขัดหน้างานไม่เรียบใช่ไหม ล้อขัดม้านั่งช่วยได้ ในคลิปนี้ถูกกว่าข้างนอกเยอะมาก หินขัดเกรดอุตสาหกรรมสำหรับงานหนัก ขัดไม้และโลหะได้เนียนกริบประหยัดแรง ประหยัดเวลา กดตะกร้ากันด่วนๆ เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, pair of abrasive grinding wheels on wooden workbench, heavy duty tools, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้บอกเลยว่าของมาน้อยและกำลังจะหมดไวมาก ในคลิปถูกกว่าข้างนอกเยอะ ล้อขัดม้านั่ง หินขัดใช้งานหนักเกรดอุตสาหกรรมแท้ ขัดโลหะไม้เซรามิกโคตรดี ทนทานสุดๆ รีบกดตะกร้าสั่งซื้อกันก่อนหมดนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, industrial grinding wheels, fine and coarse grit, workshop setting, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ใช้เองแล้วดีจนต้องบอกต่อเพื่อนๆ ทุกคน ในคลิปถูกกว่าข้างนอกเยอะมาก ล้อขัดม้านั่ง อุปกรณ์ช่างเกรดอุตสาหกรรมสำหรับงานหนัก ขัดโลหะและเซรามิกเนียนกริบไม่มีที่ติ ของดีต้องรีบกดตะกร้าซื้อเลยนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, heavy duty grinding wheels, abrasive stones for bench grinder, workshop background, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายช่างตัวจริงเสียงจริงต้องมีติดร้านไว้เลยนะ ในคลิปถูกกว่าข้างนอกเยอะ ล้อขัดม้านั่ง หินขัดสำหรับงานหนักเกรดอุตสาหกรรม ขัดไม้โลหะเซรามิกได้เนียนฉับไว ทนทานคุ้มค่า กดตะกร้าสั่งด่วนๆ เลยทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, pair of grinding wheels, heavy duty abrasive stones, workshop tool background, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เบื่อไหมกับหินขัดที่สึกไวและกินชิ้นงานพัง ล้อขัดม้านั่งช่วยแก้ปัญหาได้ ในคลิปนี้ถูกกว่าเยอะ หินขัดเกรดอุตสาหกรรมงานหนัก ขัดโลหะไม้เซรามิกได้เรียบเนียนเป๊ะ รีบกดตะกร้ากันตอนนี้เลยนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, industrial abrasive grinding wheels, workshop bench, professional tools, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ของกำลังจะหมดและล็อตนี้มาน้อยมากจริงๆ นะจ๊ะ ในคลิปถูกกว่าข้างนอกเยอะ ล้อขัดม้านั่ง หินขัดเกรดอุตสาหกรรมสำหรับใช้งานหนัก ขัดไม้โลหะและเซรามิกได้เนียนกริบ รีบกดตะกร้าด่วนก่อนพลาดของดี",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, coarse and fine grinding wheels, heavy duty industrial stones, workshop setting, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนป้ายยามาอีกทีเลยต้องรีบเอามาบอกต่อ ในคลิปถูกกว่าข้างนอกเยอะมาก ล้อขัดม้านั่ง หินขัดใช้งานหนักเกรดอุตสาหกรรม ขัดโลหะไม้เซรามิกได้เนี้ยบกริบ งานจบไวแรงไม่ตก กดตะกร้าสั่งซื้อด่วนๆ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, pair of grinding wheels for industrial use, abrasive texture, workshop background, no text, no logo, no children, no baby, no kids",
+      "tts_text": "คนชอบซ่อมของเองและสายช่างห้ามพลาดเด็ดขาด ในคลิปถูกกว่าข้างนอกเยอะ ล้อขัดม้านั่ง หินขัดเกรดอุตสาหกรรมสำหรับงานหนัก ขัดโลหะไม้เซรามิกดีเยี่ยม ทนทานไม่แตกง่าย รีบกดตะกร้าสั่งกันได้เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, industrial grinding wheels on workbench, heavy duty abrasive stones, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เจอปัญหางานขัดแล้วผิวชิ้นงานเป็นรอยใช่ไหม ล้อขัดม้านั่งช่วยได้ ในคลิปถูกกว่าเยอะ หินขัดเกรดอุตสาหกรรมสำหรับใช้งานหนัก ขัดโลหะไม้เซรามิกได้เรียบเนียนกริบ รีบกดตะกร้าสั่งซื้อด่วนจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, pair of coarse and fine grinding wheels, industrial workshop tools, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ล็อตนี้บอกเลยว่ามาน้อยและกำลังจะหมดเกลี้ยงแล้ว ในคลิปถูกกว่าข้างนอกเยอะมาก ล้อขัดม้านั่ง หินขัดเกรดอุตสาหกรรมงานหนัก ขัดโลหะไม้เซรามิกได้ทนทานโคตรๆ รีบกดตะกร้ากันตอนนี้ก่อนหมดนะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, heavy duty grinding wheels for bench grinder, workshop setup, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เพื่อนฝากบอกต่อว่าของมันต้องมีติดโรงรถไว้เลย ในคลิปถูกกว่าข้างนอกเยอะ ล้อขัดม้านั่ง หินขัดใช้งานหนักเกรดอุตสาหกรรม ขัดไม้โลหะเซรามิกเรียบเนียนกริบ งานเสร็จไวทันใจ กดตะกร้าด่วนๆ เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, industrial abrasive grinding wheels pair, workshop background, professional tools, no text, no logo, no children, no baby, no kids",
+      "tts_text": "สายช่างตัวยงคนไหนยังไม่มีถือว่าพลาดมาก ในคลิปถูกกว่าข้างนอกเยอะสุดๆ ล้อขัดม้านั่ง หินขัดเกรดอุตสาหกรรมสำหรับใช้งานหนัก ขัดโลหะไม้เซรามิกได้เนียนเป๊ะ ทนมือทนไม้ รีบกดตะกร้าซื้อเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, coarse and fine grinding wheels on workbench, industrial tools, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ปัญหางานขัดช้าและหินหมดคมไวจะหมดไป ล้อขัดม้านั่งช่วยได้ ในคลิปถูกกว่าเยอะมาก หินขัดเกรดอุตสาหกรรมสำหรับงานหนัก ขัดไม้โลหะเซรามิกได้เนียนกริบไม่มีสะดุด รีบกดตะกร้าสั่งซื้อกันด่วนๆ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, heavy duty grinding wheels, industrial abrasive stones, workshop setting, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ของเข้ามาน้อยมากและกำลังจะหมดสต็อกแล้วนะจ๊ะ ในคลิปถูกกว่าข้างนอกเยอะ ล้อขัดม้านั่ง หินขัดใช้งานหนักเกรดอุตสาหกรรม ขัดโลหะไม้เซรามิกได้ทนทานโคตรๆ รีบกดตะกร้าสั่งซื้อก่อนหมดสต็อก",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic, visual_prompt, pair of industrial grinding wheels, abrasive stones for heavy duty work, workshop background, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ซื้อมาลองใช้เองแล้วดีจริงเลยต้องเอามาบอกต่อ ในคลิปถูกกว่าข้างนอกเยอะมาก ล้อขัดม้านั่ง หินขัดเกรดอุตสาหกรรมสำหรับงานหนัก ขัดไม้โลหะเซรามิกเนียนกริบไม่มีที่ติ รีบกดตะกร้ากันด่วนเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    }
+  ],
+  "1738459226502300951": [
+    {
+      "visual_prompt": "9:16 photorealistic close up of wooden grain food waste plates stacked neatly with a storage base, kitchen table setting, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โอ๊ย คนที่กินขว้างไม่ดูตาม้าตาเรือต้องฟังทางนี้ ในคลิปถูกกว่าข้างนอกเยอะมาก จานรองเศษอาหารลายลายไม้สวยมาก ดีไซน์เก๋ไม่ซ้ำใคร วางกระดูกและเศษอาหารได้สะดวก วางซ้อนกันอิสระเก็บเรียบร้อย รีบกดตะกร้าด่วนเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic top view of wood pattern plates holding snacks and food waste on a dining table, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย คนชอบกินของอร่อยแต่เกลียดโต๊ะรกตัวจริงดูไว้ ในคลิปนี้ราคาถูกกว่าที่อื่นเยอะ จานรองเศษอาหารรุ่นใหม่ลายไม้สวยหรู ดีไซน์ไม่เหมือนใครเหมาะกับครอบครัว วางเศษกระดูกผลไม้ได้สะอาดตา กดตะกร้ากันตอนนี้เลยนะแม่",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic hands placing a wooden texture plate onto a storage container on a bright kitchen counter, no text, no logo, no children, no baby, no kids",
+      "tts_text": "อุ๊ย ใครยังใช้จานธรรมดาวางเศษกระดูกบนโต๊ะเชยระเบิด ในคลิปนี้ถูกกว่าท้องตลาดเยอะเวอร์ จานรองเศษอาหารลายไม้สวยงาม ดีไซน์ไม่ซ้ำใครเหมาะสำหรับครอบครัว ใช้ทานข้าววางกระดูกสะดวกสุดๆ ฐานจัดเก็บเป็นระเบียบ กดสั่งตะกร้าเร็ว",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic assorted wood texture plates arranged with food and a glass of juice on a table, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม่ คนที่ชอบทำโต๊ะอาหารเลอะเทอะฟังทางนี้ด่วน ในคลิปราคาถูกกว่าข้างนอกแบบไม่น่าเชื่อ จานรองเศษอาหารรุ่นใหม่ลายไม้สวยมาก ดีไซน์ไม่เหมือนใครใช้ในครอบครัว วางเศษอาหารได้เรียบร้อยไม่เกะกะ รีบกดซื้อในตะกร้าเลยจ้า",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic close up of stackable wood patterned small plates with a storage base, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม คนชอบกินทิ้งกินขว้างบนโต๊ะต้องดูเลย ในคลิปนี้ถูกกว่าราคาปกติข้างนอกเยอะมาก จานรองเศษอาหารลายลายไม้สวย ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางกระดูกและเศษต่างๆ สะดวกมาก ฐานวางซ้อนอิสระ กดตะกร้าไวๆ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic a stylish wooden patterned plate holding chicken bones on a clean dining table, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ว้าย คนที่ไม่มีที่ทิ้งเศษอาหารบนโต๊ะมาดูนี่เลย ในคลิปถูกกว่าข้างนอกเยอะแยะมากมาย จานรองเศษอาหารรุ่นใหม่ลายไม้สวยงาม ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว ทานข้าววางเศษอาหารสะดวกเป็นระเบียบ กดตะกร้าด่วนจี๋เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic neat stack of wood grain dishes next to a fruit bowl in a modern kitchen, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โธ่ เอ้ย คนชอบปล่อยให้โต๊ะกินข้าวรกเป็นกองขยะดูไว้ ในคลิปนี้ราคาถูกกว่าข้างนอกเยอะเลย จานรองเศษอาหารลายไม้สวยลอกลายธรรมชาติ ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางกระดูกเศษอาหารสะดวกสุดๆ กดตะกร้าสิรออะไร",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic overhead shot of wood patterned plates and storage base on a nice table, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย คนที่ชอบวางกระดูกเกลื่อนโต๊ะอาหารต้องฟังทางนี้ ในคลิปนี้ราคาถูกกว่าข้างนอกเยอะมาก จานรองเศษอาหารรุ่นใหม่ลายไม้งามๆ ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว ทานข้าววางเศษต่างๆ สะดวกเรียบร้อย กดตะกร้ากันเถอะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic person picking up a wood patterned plate from a storage stand, no text, no logo, no children, no baby, no kids",
+      "tts_text": "อุ๊ย คนที่ยังทิ้งกระดูกเกะกะบนโต๊ะอาหารเชยจัง ในคลิปถูกกว่าซื้อข้างนอกเยอะเวอร์ จานรองเศษอาหารลายไม้สวยหรู ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางเศษอาหารได้สะดวกแถมจัดเก็บง่าย กดสั่งในตะกร้าเดี๋ยวนี้เลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic wood texture small plates arranged nicely with food items on a cozy table, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม่ คนที่โต๊ะอาหารรกเพราะเศษกระดูกต้องดูคลิปนี้ ในคลิปถูกกว่าข้างนอกเยอะเลยจ้า จานรองเศษอาหารรุ่นใหม่ลายไม้สวย ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางเศษอาหารสะดวก ฐานเก็บซ้อนได้อิสระ กดตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic stylish wood patterned plates on a modern dining room setup, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โอ๊ย คนกินอาหารแล้ววางเศษกระดูกเกลื่อนกลาดฟังทางนี้ ในคลิปนี้ถูกกว่าข้างนอกเยอะมาก จานรองเศษอาหารลายไม้สวยสะดุดตา ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางเศษต่างๆ สะดวกสะอาดตา กดตะกร้ากันเลยทุกคน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic close up of stackable wooden style plates with storage organizer, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม คนที่โต๊ะกินข้าวไม่เป็นระเบียบต้องรีบดูเลย ในคลิปราคาถูกกว่าข้างนอกเยอะมาก จานรองเศษอาหารรุ่นใหม่ลายไม้สวยงาม ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว ทานข้าววางกระดูกเศษอาหารสะดวกสุดยอด กดตะกร้าไวๆ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic elegant wood grain dishes with food waste arranged on a dining table, no text, no logo, no children, no baby, no kids",
+      "tts_text": "ว้าย คนไม่มีที่ทิ้งเศษอาหารเวลาทานข้าวมาดูนี่ ในคลิปราคาถูกกว่าข้างนอกเยอะแยะ จานรองเศษอาหารลายไม้สวยลอกลายธรรมชาติ ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางเศษกระดูกสะดวกแถมจัดเก็บง่าย กดตะกร้าสิ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic modern wood texture plates with a storage base on a clean kitchen table, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย คนที่ชอบวางเศษกระดูกเรี่ยราดบนโต๊ะอาหารฟังทางนี้ ในคลิปถูกกว่าข้างนอกเยอะเลย จานรองเศษอาหารรุ่นใหม่ลายไม้สวยหรู ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว ทานข้าววางเศษต่างๆ สะดวกมาก กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic a stack of wooden texture plates and a storage container on a table, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โธ่ เอ้ย คนที่โต๊ะอาหารดูรกเวลาทานข้าวต้องดูด่วน ในคลิปถูกกว่าข้างนอกเยอะมาก จานรองเศษอาหารลายไม้สวยเป๊ะ ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางกระดูกและเศษอาหารสะดวกสุดๆ ฐานเก็บอิสระ กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic stylish wood patterned plates holding snacks with a storage base, no text, no logo, no children, no baby, no kids",
+      "tts_text": "อุ๊ย คนที่ชอบทิ้งกระดูกเกลื่อนโต๊ะแบบไม่สวยงามดูทางนี้ ในคลิปราคาถูกกว่าข้างนอกเยอะมาก จานรองเศษอาหารรุ่นใหม่ลายไม้สวย ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางเศษอาหารสะดวกสะอาดเรียบร้อย กดตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic beautiful wood grain plates arranged neatly on a dining table setting, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม่ คนที่กินข้าวแล้วโต๊ะรกตลอดเวลาฟังทางนี้ ในคลิปถูกกว่าข้างนอกเยอะมาก จานรองเศษอาหารลายไม้สวยงาม ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว ทานข้าววางกระดูกและเศษต่างๆ สะดวกมาก รีบกดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic wood patterned small plates stacked inside a storage holder, no text, no logo, no children, no baby, no kids",
+      "tts_text": "แหม คนไม่มีระเบียบเวลาวางเศษกระดูกบนโต๊ะดูซะ ในคลิปราคาถูกกว่าข้างนอกเยอะมาก จานรองเศษอาหารรุ่นใหม่ลายไม้สวยแจ่ม ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางเศษอาหารสะดวก จัดเก็บง่าย กดตะกร้าสิคะ",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic top down view of stylish wood texture plates with food waste on table, no text, no logo, no children, no baby, no kids",
+      "tts_text": "โอ๊ย คนที่โต๊ะอาหารเลอะเทอะเวลาทานข้าวต้องดูคลิปนี้ ในคลิปถูกกว่าข้างนอกเยอะมาก จานรองเศษอาหารลายไม้สวยหรู ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางกระดูกและเศษต่างๆ สะดวกสุดๆ กดตะกร้าด่วน",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    },
+    {
+      "visual_prompt": "9:16 photorealistic elegant wood grain dishes and a storage base on a dining room table, no text, no logo, no children, no baby, no kids",
+      "tts_text": "เฮ้ย คนที่ยังหาที่ทิ้งเศษอาหารบนโต๊ะไม่ได้มาดูไวๆ ในคลิปถูกกว่าข้างนอกเยอะเลย จานรองเศษอาหารรุ่นใหม่ลายไม้สวย ดีไซน์ไม่เหมือนใครเหมาะใช้ในครอบครัว วางเศษกระดูกและเศษต่างๆ สะดวกมาก กดตะกร้าเลย",
+      "audio": "female_thai",
+      "duration": "แปดวินาที"
+    }
   ]
 }
